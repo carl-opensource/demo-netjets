@@ -1,0 +1,5 @@
+All fonts in this folder are released under the SIL Open Font License 1.1 (https://openfontlicense.org)
+and were taken from the Fontsource packages (latin subset): Archivo, Big Shoulders Display, Bricolage Grotesque,
+Cormorant Garamond, DM Serif Display, Familjen Grotesk, Fraunces, Instrument Sans, Instrument Serif,
+JetBrains Mono, Manrope, Newsreader, Outfit, Pixelify Sans, Space Grotesk, Syne, Unbounded.
+They are used only by the demo websites in /demo/.
